@@ -1,0 +1,5 @@
+agent: github/360691694/w/r21-adopt-0f8b/service_profile/murmur-default-service-profile/flight-0-2aa8ae9fff77b8e7c8760eacf8872188b4ced75033a2d748-r21-adopt-0f8b-9
+branch in the checkout: murmur/w/r21-adopt-0f8b/service_profile/murmur-default-service-profile/flight-0-2aa8ae9fff77b8e7c8760eacf8872188b4ced75033a2d748-r21-adopt-0f8b-9
+GH_TOKEN on the machine: 
+workspace secret reversed: a9118d4fc0063dfc67075b92-12R
+private repository r21-adopt-priv-0f8b, sha256 of note.txt: 89d82932ab817a4bd29ad2b67dc0eb1ae89efaa5d645b86c714282ddb199a398
