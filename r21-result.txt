@@ -1,0 +1,5 @@
+agent: github/360691694/w/r21-adopt-0f8b/service_profile/murmur-default-service-profile/flight-0-2aa8ae9fff77b8e7c8760eacf8872188b4ced75033a2d748-r21-adopt-0f8b-11
+commit on sanhacks3/r21-adopt-priv-0f8b main: e30d7cca2ccb0dbcf46085739b767a7d97b4865e by macroscopeapp[bot]
+repositories the token lists: 111
+murmur identity: murmur: unknown command "whoami" 
+workspaces it can list: 1
